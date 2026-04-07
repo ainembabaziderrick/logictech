@@ -13,7 +13,8 @@ class MessageModel extends Model
     protected $fillable = [
         'name',
         'email',
-        'number',
+        'phone',
+        'subject',
         'message',
         
         ];

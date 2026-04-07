@@ -128,7 +128,7 @@
 </section>
 <!-- /Why Us Section -->
  
-    <!-- Contact Section -->
+     <!-- Contact Section -->
 <section id="contact" class="contact section">
 
   <!-- Section Title -->
@@ -174,8 +174,8 @@
 
       <div class="col-lg-7">
 
-        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-
+        <form action="admin/messages/add" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              @csrf
           <div class="row gy-4">
 
             <div class="col-md-6">
@@ -189,6 +189,11 @@
             </div>
 
             <div class="col-md-12">
+              <label for="phone-field" class="pb-2">Phone</label>
+              <input type="text" name="phone" id="phone-field" class="form-control" required>
+            </div>
+
+            <div class="col-md-12">
               <label for="subject-field" class="pb-2">Subject</label>
               <input type="text" name="subject" id="subject-field" class="form-control" required>
             </div>
@@ -196,12 +201,7 @@
             <div class="col-md-12">
               <label for="message-field" class="pb-2">Message</label>
               <textarea name="message" id="message-field" rows="10" class="form-control" required></textarea>
-            </div>
-
-            <div class="col-md-12 text-center">
-              <div class="loading">Loading</div>
-              <div class="error-message"></div>
-              <div class="sent-message">Your message has been sent successfully. Our team will get back to you shortly.</div>
+            </div>           
 
               <button type="submit" class="btn btn-primary">Send Message</button>
             </div>

@@ -346,7 +346,7 @@
       <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
         <div class="pricing-item">
           <h3>Starter Package</h3>
-          <h4><sup>UGX</sup>500,000+</h4>
+          <h4><sup>UGX</sup>530,000+</h4>
           <ul>
             <li><i class="bi bi-check"></i> <span>Basic Business Website</span></li>
             <li><i class="bi bi-check"></i> <span>Responsive Design</span></li>
@@ -362,7 +362,7 @@
       <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
         <div class="pricing-item featured">
           <h3>Business Package</h3>
-          <h4><sup>UGX</sup>1,500,000+</h4>
+          <h4><sup>UGX</sup>2,700,000+</h4>
           <ul>
             <li><i class="bi bi-check"></i> <span>Custom Website / Web Application</span></li>
             <li><i class="bi bi-check"></i> <span>Admin Dashboard</span></li>
@@ -378,7 +378,7 @@
       <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="300">
         <div class="pricing-item">
           <h3>Advanced Solutions</h3>
-          <h4><sup>UGX</sup>3,000,000+</h4>
+          <h4><sup>UGX</sup>2,600,000+</h4>
           <ul>
             <li><i class="bi bi-check"></i> <span>Custom Enterprise Systems</span></li>
             <li><i class="bi bi-check"></i> <span>CCTV Installation Setup</span></li>

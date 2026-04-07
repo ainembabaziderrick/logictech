@@ -373,6 +373,30 @@
         </div>
       </div><!-- End Service Item -->
 
+      <!-- Computer Sales -->
+            <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="700">
+            <div class="service-item position-relative">
+                <div class="icon"><i class="bi bi-laptop icon"></i></div>
+                <h4><a href="#" class="stretched-link">Computer Sales</a></h4>
+                <p>
+                We supply high-quality laptops, desktops, accessories, and IT equipment 
+                from trusted brands to meet your personal and business needs.
+                </p>
+            </div>
+            </div><!-- End Service Item -->
+
+            <!-- Network Engineering -->
+            <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="800">
+            <div class="service-item position-relative">
+                <div class="icon"><i class="bi bi-hdd-network icon"></i></div>
+                <h4><a href="#" class="stretched-link">Network Engineering</a></h4>
+                <p>
+                We design, install, and maintain secure and efficient network infrastructures 
+                including LAN, WAN, Wi-Fi setups, and server configurations.
+                </p>
+            </div>
+            </div><!-- End Service Item -->
+
     </div>
 
   </div>
@@ -527,10 +551,10 @@
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
         <div class="team-member d-flex align-items-start">
           <div class="pic">
-            <img src="assets/img/person/ceo.webp" class="img-fluid" alt="CEO">
+            <img src="{{asset('assets/img/derrick.jpeg')}}" class="img-fluid" alt="CEO">
           </div>
           <div class="member-info">
-            <h4>Company Leadership</h4>
+            <h4>Ainembabazi Derrick</h4>
             <span>Chief Executive Officer</span>
             <p>Leads the company vision, strategy, and ensures delivery of high-quality technology solutions to clients.</p>
             <div class="social">
@@ -549,9 +573,12 @@
             <img src="assets/img/person/cto.webp" class="img-fluid" alt="CTO">
           </div>
           <div class="member-info">
-            <h4>Technical Lead</h4>
-            <span>Chief Technology Officer</span>
-            <p>Oversees system architecture, software development, and ensures all technical solutions are scalable and efficient.</p>
+            <h4>Kemigisha Prenela</h4>
+            <span>Secretary </span>
+            <p>
+                Responsible for managing administrative tasks, coordinating communication within the team, 
+                organizing meetings, maintaining records, and ensuring smooth day-to-day operations of the organization.
+            </p>
             <div class="social">
               <a href="#"><i class="bi bi-linkedin"></i></a>
               <a href="#"><i class="bi bi-github"></i></a>
@@ -568,7 +595,7 @@
             <img src="assets/img/person/dev.webp" class="img-fluid" alt="Developer">
           </div>
           <div class="member-info">
-            <h4>Software Engineer</h4>
+            <h4>Mugerwa Frank</h4>
             <span>Full Stack Developer</span>
             <p>Responsible for building web applications, management systems, and integrating backend and frontend functionalities.</p>
             <div class="social">
@@ -587,8 +614,8 @@
             <img src="assets/img/person/support.webp" class="img-fluid" alt="Support">
           </div>
           <div class="member-info">
-            <h4>IT Support & Field Technician</h4>
-            <span>Support Specialist</span>
+            <h4>Mweteise Deus</h4>
+            <span>IT Support & Field Technician</span>
             <p>Handles CCTV installations, GPS tracking setup, troubleshooting, and provides on-site and remote technical support.</p>
             <div class="social">
               <a href="#"><i class="bi bi-whatsapp"></i></a>
@@ -622,7 +649,7 @@
       <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
         <div class="pricing-item">
           <h3>Starter Package</h3>
-          <h4><sup>UGX</sup>500,000+</h4>
+          <h4><sup>UGX</sup>530,000+</h4>
           <ul>
             <li><i class="bi bi-check"></i> <span>Basic Business Website</span></li>
             <li><i class="bi bi-check"></i> <span>Responsive Design</span></li>
@@ -638,7 +665,7 @@
       <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
         <div class="pricing-item featured">
           <h3>Business Package</h3>
-          <h4><sup>UGX</sup>1,500,000+</h4>
+          <h4><sup>UGX</sup>1,700,000+</h4>
           <ul>
             <li><i class="bi bi-check"></i> <span>Custom Website / Web Application</span></li>
             <li><i class="bi bi-check"></i> <span>Admin Dashboard</span></li>
@@ -654,7 +681,7 @@
       <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="300">
         <div class="pricing-item">
           <h3>Advanced Solutions</h3>
-          <h4><sup>UGX</sup>3,000,000+</h4>
+          <h4><sup>UGX</sup>2,600,000+</h4>
           <ul>
             <li><i class="bi bi-check"></i> <span>Custom Enterprise Systems</span></li>
             <li><i class="bi bi-check"></i> <span>CCTV Installation Setup</span></li>
@@ -948,8 +975,8 @@
 
       <div class="col-lg-7">
 
-        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-
+        <form action="admin/messages/add" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              @csrf
           <div class="row gy-4">
 
             <div class="col-md-6">
@@ -960,6 +987,11 @@
             <div class="col-md-6">
               <label for="email-field" class="pb-2">Your Email</label>
               <input type="email" name="email" id="email-field" class="form-control" required>
+            </div>
+
+            <div class="col-md-12">
+              <label for="phone-field" class="pb-2">Phone</label>
+              <input type="text" name="phone" id="phone-field" class="form-control" required>
             </div>
 
             <div class="col-md-12">

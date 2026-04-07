@@ -48,11 +48,12 @@ public function messages_list_sub(Request $request)
         $save = new MessageModel;
         $save->name = trim($request->name);
         $save->email = trim($request->email);
-        $save->number = trim($request->number);
+        $save->phone = trim($request->phone);
+        $save->subject = trim($request->subject);
         $save->message = trim($request->message);       
         $save->save();
 
-        return redirect('/contactus')->with('success', 'We have received your message, We shall respond soon');
+        return redirect()->route('contact')->with('success', 'We have received your message, We shall respond soon');
         
     }
 
