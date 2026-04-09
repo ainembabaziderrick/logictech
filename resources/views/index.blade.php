@@ -8,8 +8,6 @@
 
 @section('home_content')
 
-@include('message')
-
  <main class="main">
 
     <!-- Hero Section -->
@@ -27,6 +25,9 @@
           LogicTech Innovationz provides professional services in web design, system development, 
           CCTV camera installation, GPS tracking, and digital marketing to help your business grow and stay secure.
         </p>
+
+        @include('message')
+
 
         <div class="d-flex">
           <a href="#services" class="btn-get-started">Explore Services</a>
@@ -611,7 +612,7 @@
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
         <div class="team-member d-flex align-items-start">
           <div class="pic">
-            <img src="assets/img/person/support.webp" class="img-fluid" alt="Support">
+            <img src="assets/img/deus.jpeg" class="img-fluid" alt="Support">
           </div>
           <div class="member-info">
             <h4>Mweteise Deus</h4>
@@ -975,7 +976,7 @@
 
       <div class="col-lg-7">
 
-        <form action="admin/messages/add" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+        <form action="admin/messages/add" method="post"  data-aos="fade-up" data-aos-delay="200">
               @csrf
           <div class="row gy-4">
 
@@ -1004,10 +1005,7 @@
               <textarea name="message" id="message-field" rows="10" class="form-control" required></textarea>
             </div>
 
-            <div class="col-md-12 text-center">
-              <div class="loading">Loading</div>
-              <div class="error-message"></div>
-              <div class="sent-message">Your message has been sent successfully. Our team will get back to you shortly.</div>
+            <div class="col-md-12 text-center">              
 
               <button type="submit" class="btn btn-primary">Send Message</button>
             </div>

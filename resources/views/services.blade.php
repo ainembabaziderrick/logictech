@@ -362,7 +362,7 @@
       <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
         <div class="pricing-item featured">
           <h3>Business Package</h3>
-          <h4><sup>UGX</sup>2,700,000+</h4>
+          <h4><sup>UGX</sup>1,700,000+</h4>
           <ul>
             <li><i class="bi bi-check"></i> <span>Custom Website / Web Application</span></li>
             <li><i class="bi bi-check"></i> <span>Admin Dashboard</span></li>
@@ -394,7 +394,7 @@
 
   </div>
 
-</section><!-- /Pricing Section -->   
+</section><!-- /Pricing Section -->  
 
     <!-- FAQ Section -->
 <section id="faq-2" class="faq-2 section light-background">

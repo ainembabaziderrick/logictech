@@ -4,7 +4,7 @@
       <a href="{{ url('/') }}" class="logo d-flex align-items-center me-auto">
         <!-- Uncomment the line below if you also wish to use an image logo -->
          <img src="{{ asset('assets/img/logic.jpeg') }}" alt=""> 
-        <h1 class="sitename">Logic Tech</h1>
+        <h1 class="sitename">LogicTech</h1>
       </a>
 
       <nav id="navmenu" class="navmenu">

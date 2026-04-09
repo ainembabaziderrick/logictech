@@ -22,6 +22,8 @@
           and digital marketing services.
         </p>
 
+        @include('message')
+
         <div class="d-flex gap-3">
           <a href="#contact" class="btn-get-started">Send Message</a>
 
@@ -128,7 +130,7 @@
 </section>
 <!-- /Why Us Section -->
  
-     <!-- Contact Section -->
+      <!-- Contact Section -->
 <section id="contact" class="contact section">
 
   <!-- Section Title -->
@@ -174,7 +176,7 @@
 
       <div class="col-lg-7">
 
-        <form action="admin/messages/add" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+        <form action="admin/messages/add" method="post"  data-aos="fade-up" data-aos-delay="200">
               @csrf
           <div class="row gy-4">
 
@@ -201,7 +203,9 @@
             <div class="col-md-12">
               <label for="message-field" class="pb-2">Message</label>
               <textarea name="message" id="message-field" rows="10" class="form-control" required></textarea>
-            </div>           
+            </div>
+
+            <div class="col-md-12 text-center">              
 
               <button type="submit" class="btn btn-primary">Send Message</button>
             </div>

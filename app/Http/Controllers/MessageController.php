@@ -53,7 +53,7 @@ public function messages_list_sub(Request $request)
         $save->message = trim($request->message);       
         $save->save();
 
-        return redirect()->route('contact')->with('success', 'We have received your message, We shall respond soon');
+        return redirect()->back()->with('success', 'We have received your message, We shall respond soon');
         
     }
 
